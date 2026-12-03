@@ -1,7 +1,7 @@
 {
   "qq_number": "362286062",
   "group_number": "813745484",
-  "updated_at": "2026-12-03T13:15:17+00:00",
+  "updated_at": "2026-12-03T13:17:52+00:00",
   "skins": [
     {
       "name": "地球贴纸27",
@@ -3800,6 +3800,13 @@
       "thumb": "保底172-闷.bds_py_26_light_thumb.png",
       "full": "保底172-闷.bds_py_26_light_thumb.png",
       "file_id": "a8a7c320d6942b3ec66782855c8f27da"
+    },
+    {
+      "name": "杳杳贴纸永会［保底173-闷］QQ362286062",
+      "file": "保底173-闷.bds",
+      "thumb": "保底173-闷.bds_py_26_light_thumb.png",
+      "full": "保底173-闷.bds_py_26_light_thumb.png",
+      "file_id": "462316ea8f542a245a24f4604d45e1ee"
     }
   ]
 }
