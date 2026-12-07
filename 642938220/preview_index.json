@@ -1,7 +1,7 @@
 {
   "qq_number": "362286062",
   "group_number": "642938220",
-  "updated_at": "2026-12-07T13:47:38+00:00",
+  "updated_at": "2026-12-07T13:53:49+00:00",
   "skins": [
     {
       "name": "2141杳杳［古早兔熊］会专QQ362286092二传替我挡灾",
@@ -3928,6 +3928,13 @@
       "thumb": "保底102-闷融.bdi_py_26_light_thumb.png",
       "full": "保底102-闷融.bdi_py_26_light_thumb.png",
       "file_id": "04c580e11e7b06931b7b64ae93d130af"
+    },
+    {
+      "name": "杳杳全彩年会［保底102-闷］QQ362286062",
+      "file": "保底102-闷彩.bdi",
+      "thumb": "保底102-闷彩.bdi_py_26_light_thumb.png",
+      "full": "保底102-闷彩.bdi_py_26_light_thumb.png",
+      "file_id": "544a6d7ca61947ce574f4147d922b231"
     }
   ]
 }
