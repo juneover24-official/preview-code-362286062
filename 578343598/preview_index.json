@@ -1,7 +1,7 @@
 {
   "qq_number": "362286062",
   "group_number": "578343598",
-  "updated_at": "2026-12-09T05:31:35+00:00",
+  "updated_at": "2026-12-14T15:04:02+00:00",
   "skins": [
     {
       "name": "2141杳杳［古早兔熊］会专QQ362286092二传替我挡灾",
@@ -2633,13 +2633,6 @@
       "file_id": "e64075d86f2ecdc24e797424afd2aa87"
     },
     {
-      "name": "杳杳［2275］会专QQ362286062",
-      "file": "杳杳2275会专.bdi",
-      "thumb": "杳杳2275会专.bdi_py_26_light_thumb.png",
-      "full": "杳杳2275会专.bdi_py_26_light_thumb.png",
-      "file_id": "b85d82dba0d1419c8152f090921d2c96"
-    },
-    {
       "name": "杳杳［2274］会专QQ362286062",
       "file": "杳杳2274会专.bdi",
       "thumb": "杳杳2274会专.bdi_py_26_light_thumb.png",
@@ -2666,6 +2659,13 @@
       "thumb": "保底148-脆彩.bdi_py_26_light_thumb.png",
       "full": "保底148-脆彩.bdi_py_26_light_thumb.png",
       "file_id": "41905eab988aa7f2fbd94aa9b17af17d"
+    },
+    {
+      "name": "杳杳［2275］会专QQ362286062",
+      "file": "杳杳2275会专.bdi",
+      "thumb": "杳杳2275会专.bdi_py_26_light_thumb.png",
+      "full": "杳杳2275会专.bdi_py_26_light_thumb.png",
+      "file_id": "b85d82dba0d1419c8152f090921d2c96"
     }
   ]
 }
