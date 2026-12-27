@@ -1,7 +1,7 @@
 {
   "qq_number": "362286062",
   "group_number": "813745484",
-  "updated_at": "2026-12-26T23:57:56+00:00",
+  "updated_at": "2026-12-27T10:31:25+00:00",
   "skins": [
     {
       "name": "地球贴纸27",
@@ -4398,13 +4398,6 @@
       "file_id": "0433a31ca70b2e80e63ef8e4b66b6bfc"
     },
     {
-      "name": "杳杳贴纸永会［保底192-脆］QQ362286062",
-      "file": "保底192-脆.bdi",
-      "thumb": "保底192-脆.bdi_py_26_light_thumb.png",
-      "full": "保底192-脆.bdi_py_26_light_thumb.png",
-      "file_id": "479df4c0cafaa14470aa9fca10be2230"
-    },
-    {
       "name": "杳杳贴纸永会［保底192-闷］QQ362286062",
       "file": "保底192-闷.bds",
       "thumb": "保底192-闷.bds_py_26_light_thumb.png",
@@ -5124,6 +5117,13 @@
       "thumb": "保底43.bds_py_26_light_thumb.png",
       "full": "保底43.bds_py_26_light_thumb.png",
       "file_id": "4e476385b803e204f61d12ea027fe50f"
+    },
+    {
+      "name": "杳杳贴纸永会［保底192-脆］QQ362286062",
+      "file": "保底192-脆.bdi",
+      "thumb": "保底192-脆.bdi_py_26_light_thumb.png",
+      "full": "保底192-脆.bdi_py_26_light_thumb.png",
+      "file_id": "479df4c0cafaa14470aa9fca10be2230"
     }
   ]
 }
